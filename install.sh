@@ -1,7 +1,7 @@
 #!/bin/sh
 # NexusRMM one-click installer
 set -e
-VERSION="0.1.10"
+VERSION="0.1.11"
 if ! command -v curl >/dev/null 2>&1 || ! command -v tar >/dev/null 2>&1; then
   if command -v apt-get >/dev/null 2>&1; then
     apt-get update && apt-get install -y curl ca-certificates tar

@@ -13,7 +13,7 @@
 # only then runs the bundle installer. A missing/mismatched checksum
 # fails closed: nothing is extracted or executed.
 set -eu
-VERSION="0.1.33"
+VERSION="0.1.34"
 DOWNLOAD_ONLY=0
 for arg in "$@"; do
   case "$arg" in
